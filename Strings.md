@@ -20,7 +20,7 @@ Go ahead and echo a string of your choice on line 8. Try out the concatenation o
 		<body>
 			<p>
 			  <?php
-				echo "Sup" . " " . "breh"
+				echo "Sup" . " " . "breh";
 			  ?>
 			</p>
 		</body>
