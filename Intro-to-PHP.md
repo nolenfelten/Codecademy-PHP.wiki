@@ -1,0 +1,1 @@
+This tutorial will introduce you to PHP, a server-side scripting language you can use to make dynamic websites and web applications.
